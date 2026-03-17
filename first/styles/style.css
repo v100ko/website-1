@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo-badge {
+  background: #2563eb;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #333;
+}
+
+.collection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 50px;
+}
+
+.new-collection {
+  flex: 1;
+}
+
+.new-collection h1 {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.new-collection p {
+  color: #636161;
+  margin-bottom: 30px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-blue {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.product-card {
+  width: 400px;
+  background: white;
+  padding: 15px;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-image {
+  height: 300px;
+  background: #f3f4f6;
+  border-radius: 20px;
+  position: relative;
+}
+
+.featured-label {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #2563eb;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 10px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #888;
+}
+.products-section {
+  padding: 60px 10%;
+  background-color: #ffffff;
+}
+
+.section-header {
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: #8a919f;
+  margin-bottom: 25px;
+}
+
+.filter-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: right;
+}
+
+.filter-btns button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  color: #666;
+}
+
+.filter-btns .filter-active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.item-card {
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+.item-image {
+  height: 250px;
+  background: #e5e7eb;
+  border-radius: 15px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.item-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #2563eb;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.item-badge.orange {
+  background: #f97316;
+}
+
+.item-info h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.item-info p {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.item-price {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.add-to-cart {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-to-cart:hover {
+  background: #1d4ed8;
+}
+.footer {
+  background-color: #ffffff;
+  padding: 80px 10% 40px 10%;
+  border-top: 1px solid #eee;
+  font-family: sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-brand p {
+  margin-top: 20px;
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+}
+
+.link-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.link-column h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.link-column a {
+  text-decoration: none;
+  color: #605d5d;
+  font-size: 14px;
+  transition: color 0.2s;
+}
